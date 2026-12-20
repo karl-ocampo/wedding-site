@@ -33,7 +33,7 @@ function showMessage(state, message, heading = "") {
   }
 
   resultDialog.dataset.state = state;
-  resultEyebrow.textContent = state === "success" ? "Seat assignment" : "Please try again";
+  resultEyebrow.textContent = state === "success" ? "Row and side" : "Please try again";
   resultTitle.textContent = heading || (state === "success" ? "Your seat" : "We need another detail");
   resultMessage.textContent = message;
 
@@ -73,7 +73,7 @@ async function loadGuests() {
     guests = data;
     lookupButton.disabled = false;
   } catch (error) {
-    showMessage("error", "Please ask a member of the wedding team for your seat assignment.", "The lookup is unavailable");
+    showMessage("error", "Please ask a member of the wedding team for your row and side.", "The lookup is unavailable");
   }
 }
 
@@ -84,8 +84,8 @@ function validGuest(guest) {
     && guest.firstNames.every((name) => typeof name === "string" && name.trim())
     && typeof guest.lastName === "string"
     && guest.lastName.trim()
-    && typeof guest.seatNumber === "string"
-    && guest.seatNumber.trim();
+    && typeof guest.seatLocation === "string"
+    && guest.seatLocation.trim();
 }
 
 form.addEventListener("submit", (event) => {
@@ -94,24 +94,31 @@ form.addEventListener("submit", (event) => {
   const submittedFirstNames = normalize(firstNameInput.value).split(" ").filter(Boolean);
   const submittedLastName = normalize(lastNameInput.value);
 
-  if (!submittedFirstNames.length || !submittedLastName) {
-    showMessage("error", "Enter both your first name and last name to continue.");
+  if (!submittedFirstNames.length) {
+    showMessage("error", "Enter at least one first name to continue.");
     return;
   }
 
   const matches = guests.filter((guest) => {
     const guestFirstNames = guest.firstNames.flatMap((name) => normalize(name).split(" "));
-    return normalize(guest.lastName) === submittedLastName
-      && submittedFirstNames.every((name) => guestFirstNames.includes(name));
+    const namesMatch = submittedFirstNames.every((name) => guestFirstNames.includes(name));
+
+    if (!namesMatch) {
+      return false;
+    }
+
+    return !submittedLastName
+      || normalize(guest.lastName) === submittedLastName
+      || normalize(guest.lastName) === "surname";
   });
 
   if (matches.length === 1) {
     const guest = matches[0];
-    showMessage("success", `Your seat is ${guest.seatNumber}.`, `${guest.firstNames.join(" ")} ${guest.lastName}`);
+    showMessage("success", `Your location is ${guest.seatLocation}.`, `${guest.firstNames.join(" ")} ${guest.lastName}`);
   } else if (matches.length > 1) {
-    showMessage("error", "More than one guest matches. Add another given name and try again.");
+    showMessage("error", "More than one guest matches. Add another given name or the surname once it is filled in.");
   } else {
-    showMessage("error", "We couldn't find a matching seat. Check the spelling and try again.");
+    showMessage("error", "We couldn't find a matching location. Check the spelling and try again.");
   }
 });
 

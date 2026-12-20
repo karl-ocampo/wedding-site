@@ -1,17 +1,46 @@
 [
-  {
-    "firstNames": ["Krizabelle"],
-    "lastName": "Ocampo",
-    "seatNumber": "Table 12, Seat 4"
-  },
-  {
-    "firstNames": ["Kim", "Lester"],
-    "lastName": "Suba",
-    "seatNumber": "Table 7, Seat 2"
-  },
-  {
-    "firstNames": ["Kaye", "Ann"],
-    "lastName": "Ocampo",
-    "seatNumber": "Table 3, Seat 1"
-  }
+  { "firstNames": ["Ellen"], "lastName": "Ocampo", "seatLocation": "Right Side, Row 1" },
+  { "firstNames": ["Gary"], "lastName": "Ocampo", "seatLocation": "Right Side, Row 1" },
+  { "firstNames": ["Maribel"], "lastName": "Ramos", "seatLocation": "Left Side, Row 1" },
+  { "firstNames": ["Venice"], "lastName": "Ramos", "seatLocation": "Left Side, Row 1" },
+
+  { "firstNames": ["Norberto"], "lastName": "Tiongson", "seatLocation": "Right Side, Row 2" },
+  { "firstNames": ["Ruby"], "lastName": "Marcelo", "seatLocation": "Right Side, Row 2" },
+  { "firstNames": ["Ronnie"], "lastName": "Tiongson", "seatLocation": "Right Side, Row 2" },
+  { "firstNames": ["Rommel"], "lastName": "Marcelo", "seatLocation": "Right Side, Row 2" },
+
+  { "firstNames": ["Fernando"], "lastName": "Arambulo", "seatLocation": "Left Side, Row 2" },
+  { "firstNames": ["Gina"], "lastName": "Dulce", "seatLocation": "Left Side, Row 2" },
+  { "firstNames": ["Dennis"], "lastName": "Dulce", "seatLocation": "Left Side, Row 2" },
+
+  { "firstNames": ["Krizabelle"], "lastName": "Ocampo", "seatLocation": "Right Side, Row 3" },
+  { "firstNames": ["Sealtiel"], "lastName": "Ocampo", "seatLocation": "Right Side, Row 3" },
+  { "firstNames": ["JM"], "lastName": "Cutillar", "seatLocation": "Right Side, Row 3" },
+  { "firstNames": ["Kris"], "lastName": "Ocampo", "seatLocation": "Right Side, Row 3" },
+
+  { "firstNames": ["Earlean"], "lastName": "Ramos", "seatLocation": "Left Side, Row 3" },
+  { "firstNames": ["Maxima"], "lastName": "Ramos", "seatLocation": "Left Side, Row 3" },
+  { "firstNames": ["Driver"], "lastName": "Driver", "seatLocation": "Left Side, Row 3" },
+
+  { "firstNames": ["Thania"], "lastName": "Getuya", "seatLocation": "Right Side, Row 4" },
+  { "firstNames": ["Kaye Ann"], "lastName": "Ocampo", "seatLocation": "Right Side, Row 4" },
+  { "firstNames": ["Kim Lester"], "lastName": "Suba", "seatLocation": "Right Side, Row 4" },
+  { "firstNames": ["Carla"], "lastName": "Suba", "seatLocation": "Right Side, Row 4" },
+
+  { "firstNames": ["Jessa"], "lastName": "Pangilinan", "seatLocation": "Left Side, Row 4" },
+  { "firstNames": ["Wesung"], "lastName": "Pangilinan", "seatLocation": "Left Side, Row 4" },
+  { "firstNames": ["Kristine"], "lastName": "Delos Santos", "seatLocation": "Left Side, Row 4" },
+  { "firstNames": ["Justine Joy"], "lastName": "Sabanal", "seatLocation": "Left Side, Row 4" },
+
+  { "firstNames": ["Rustom"], "lastName": "De Guzman", "seatLocation": "Right Side, Row 5" },
+  { "firstNames": ["John Carlo"], "lastName": "Isidro", "seatLocation": "Right Side, Row 5" },
+  { "firstNames": ["Moises"], "lastName": "Suba", "seatLocation": "Right Side, Row 5" },
+  { "firstNames": ["Judel"], "lastName": "San Jose", "seatLocation": "Right Side, Row 6" },
+  { "firstNames": ["Renz Genesis"], "lastName": "Dela Cruz", "seatLocation": "Right Side, Row 6" },
+  { "firstNames": ["Jonathan"], "lastName": "De Guzman", "seatLocation": "Right Side, Row 6" },
+
+  { "firstNames": ["Shiela May"], "lastName": "Campillanes", "seatLocation": "Left Side, Row 5" },
+  { "firstNames": ["James"], "lastName": "Campillanes", "seatLocation": "Left Side, Row 5" },
+  { "firstNames": ["Justine Joyce"], "lastName": "Escobido", "seatLocation": "Left Side, Row 5" },
+  { "firstNames": ["Malyn"], "lastName": "Alcances", "seatLocation": "Left Side, Row 5" }
 ]
