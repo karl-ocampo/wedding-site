@@ -11,7 +11,8 @@ Update `guests.json`. Each guest needs one or more given names, a last name, and
   {
     "firstNames": ["John", "Albert"],
     "lastName": "Santos",
-    "seatNumber": "Table 12, Seat 4"
+    "ceremonyLocation": "Right Side, Row 1",
+    "receptionLocation": "Table TBD, Seat TBD"
   }
 ]
 ```

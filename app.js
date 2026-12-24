@@ -33,7 +33,7 @@ function showMessage(state, message, heading = "") {
   }
 
   resultDialog.dataset.state = state;
-  resultEyebrow.textContent = state === "success" ? "Row and side" : "Please try again";
+  resultEyebrow.textContent = state === "success" ? "Your seating arrangements" : "Please try again";
   resultTitle.textContent = heading || (state === "success" ? "Your seat" : "We need another detail");
   resultMessage.textContent = message;
 
@@ -84,8 +84,10 @@ function validGuest(guest) {
     && guest.firstNames.every((name) => typeof name === "string" && name.trim())
     && typeof guest.lastName === "string"
     && guest.lastName.trim()
-    && typeof guest.seatLocation === "string"
-    && guest.seatLocation.trim();
+    && typeof guest.ceremonyLocation === "string"
+    && guest.ceremonyLocation.trim()
+    && typeof guest.receptionLocation === "string"
+    && guest.receptionLocation.trim();
 }
 
 form.addEventListener("submit", (event) => {
@@ -114,7 +116,11 @@ form.addEventListener("submit", (event) => {
 
   if (matches.length === 1) {
     const guest = matches[0];
-    showMessage("success", `Your location is ${guest.seatLocation}.`, `${guest.firstNames.join(" ")} ${guest.lastName}`);
+    showMessage(
+      "success",
+      `Ceremony: ${guest.ceremonyLocation}\n\nReception: ${guest.receptionLocation}`,
+      `${guest.firstNames.join(" ")} ${guest.lastName}`
+    );
   } else if (matches.length > 1) {
     showMessage("error", "More than one guest matches. Add another given name or the surname once it is filled in.");
   } else {
